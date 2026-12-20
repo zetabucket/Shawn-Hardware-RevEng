@@ -1,1 +1,1 @@
-A collection of my 3D Scans, or native CAD data from reverse engineering hardware for personal projects, contracted work with contractual joint ownership of the scan, or IP from dead companies that can't come after me
+A  publicly available collection of my 3D Scans, or native CAD data from reverse engineering hardware for personal projects, contracted work with contractual joint ownership of the scan, or IP from dead companies that can't come after me
