@@ -1,4 +1,4 @@
-A  publicly available collection of downsampled 3D Scans, or native CAD data from:
+A  collection of heavily downsampled 3D Scans, or native CAD data I've made public:
 - reverse engineering hardware for personal projects
 - contracted work with contractual joint ownership of the scan
 - depricated unsupported personal hardware that never made commercialization
